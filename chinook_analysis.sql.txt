@@ -1,0 +1,25 @@
+# Chinook Music Store Analysis - IT Hunar Internship Week 3
+
+**Intern:** Laraib Fatima  |  **Tools:** SQLite, sqliteonline.com
+
+## Business questions and answers
+| # | Question | Answer (top rows) |
+|---|---|---|
+| 1 | Top countries by revenue | USA (523.06), Canada (303.96), France (195.10), Brazil (190.10), Germany (156.48), UK (112.86) |
+| 2 | Top customers | Helena Holý - Czech Republic (49.62), Richard Cunningham - USA (47.62), Luis Rojas - Chile (46.62), Ladislav Kovács - Hungary (45.62), Hugh O'Reilly - Ireland (45.62) |
+| 3 | Revenue by genre | Rock (826.65), Latin (382.14), Metal (261.36), Alternative & Punk (241.56), TV Shows (93.53) |
+| 4 | Top artists | Iron Maiden (140), U2 (107), Metallica (91), Led Zeppelin (87), Os Paralamas Do Sucesso (45), Deep Purple (44) |
+| 5 | Monthly trend | Started at 35.64 (2021-01) and held steady at 37.62 (2021-02 to 2021-06) |
+| 6 | Sales by support agent | Jane Peacock (833.04), Margaret Park (775.40), Steve Johnson (720.16) |
+| 7 | Customers with no Rock purchase | None (0 rows — every customer has bought at least one Rock track) |
+| 8 | Top genre per country | Rock leads in most countries: Australia (21.78), Austria (14.85), Belgium (20.79), Brazil (80.19); Argentina is tied between Rock and Alternative & Punk (8.91) |
+
+## 3 insights
+1. **Rock Dominates the Catalog:** Rock is by far the top genre at **826.65** (more than double Latin at **382.14**), leads in most countries, and **100% of customers** have purchased at least one Rock track.
+2. **Top Revenue Markets & Artists:** USA (**523.06**) and Canada (**303.96**) generate the highest revenue, while Iron Maiden (**140** tracks), U2 (**107**), and Metallica (**91**) lead artist sales.
+3. **Balanced Support Team:** Sales across the three support agents are closely distributed, with Jane Peacock leading at **833.04**, followed by Margaret Park (**775.40**) and Steve Johnson (**720.16**).
+
+## Files
+- `chinook_analysis.sql` - all 8 queries with comments
+- `README.md` - summary of results and business insights
+
